@@ -1,0 +1,2277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Medeiros Estofados | Estofados Personalizados em Francisco Morato - 20+ Anos de Experiência</title>
+    <meta name="description" content="Medeiros Estofados: Especialistas em estofados personalizados em Francisco Morato. Sofás sob medida, reformas, poltronas e muito mais. 20+ anos transformando ambientes com qualidade e design.">
+    <meta name="keywords" content="estofados, sofá sob medida, reforma de sofá, poltronas, Francisco Morato, estofados personalizados, móveis estofados">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Reset e variáveis CSS com foco em estofados */
+        :root {
+            --marrom-escuro: #3d2c2e;
+            --marrom-medio: #5d4037;
+            --marrom-claro: #8d6e63;
+            --marrom-dourado: #a78e6d;
+            --marrom-tecido: #b9936c;
+            --bege: #d7ccc8;
+            --bege-claro: #efebe9;
+            --branco: #ffffff;
+            --preto: #222222;
+            --sombra: rgba(61, 44, 46, 0.15);
+            --gradient-marrom: linear-gradient(135deg, #3d2c2e 0%, #5d4037 100%);
+            --gradient-dourado: linear-gradient(135deg, #a78e6d 0%, #c9b18a 100%);
+            --gradient-tecido: linear-gradient(135deg, #b9936c 0%, #dac292 100%);
+            --gradient-instagram: linear-gradient(45deg, #833AB4, #FD1D1D, #F56040, #FFDC80);
+            
+            /* Variáveis responsivas */
+            --header-height: 70px;
+            --section-padding: 4rem 0;
+            --mobile-section-padding: 3rem 0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--preto);
+            line-height: 1.6;
+            background-color: var(--bege-claro);
+            overflow-x: hidden;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--marrom-escuro);
+            line-height: 1.3;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: var(--section-padding);
+            position: relative;
+            width: 100%;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3.125rem;
+            position: relative;
+            font-size: 2.5rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-tecido);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 30px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+            position: relative;
+            overflow: hidden;
+            min-height: 50px;
+            min-width: 200px;
+        }
+        
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.7s ease;
+        }
+        
+        .btn:hover:before {
+            left: 100%;
+        }
+        
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            font-size: 1.1rem;
+            padding: 16px 40px;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        }
+        
+        .btn-instagram {
+            background: var(--gradient-instagram);
+            background-size: 200% 200%;
+            color: white;
+            font-size: 1.1rem;
+            padding: 16px 40px;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(225, 48, 108, 0.3);
+            animation: instagram-gradient 3s ease infinite;
+        }
+        
+        @keyframes instagram-gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .btn-instagram:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(225, 48, 108, 0.4);
+            animation: instagram-gradient 1.5s ease infinite;
+        }
+
+        .btn-portfolio {
+            background: var(--gradient-dourado);
+            color: var(--marrom-escuro);
+            font-size: 1.1rem;
+            padding: 16px 40px;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(167, 142, 109, 0.3);
+        }
+        
+        .btn-portfolio:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(167, 142, 109, 0.4);
+        }
+        
+        /* Header com foco em estofados - LOGO MAIOR E MAIS NÍTIDA */
+        header {
+            background: var(--gradient-marrom);
+            color: var(--branco);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(61, 44, 46, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            height: var(--header-height);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            height: 100%;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+        
+        .logo-img {
+            width: 180px;
+            height: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+        }
+        
+        .logo-img:hover {
+            transform: scale(1.05);
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+        }
+        
+        .logo-img img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.6rem;
+            color: var(--branco);
+            margin-bottom: 3px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            color: var(--bege);
+            opacity: 0.95;
+        }
+        
+        .nav-menu ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        .nav-menu a {
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 5px 0;
+            white-space: nowrap;
+        }
+        
+        .nav-menu a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-tecido);
+            bottom: 0;
+            left: 0;
+            transition: width 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border-radius: 1px;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--marrom-tecido);
+        }
+        
+        .nav-menu a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--branco);
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 1001;
+        }
+        
+        .mobile-menu-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: rotate(90deg);
+        }
+        
+        /* Hero Section - Foco total em estofados */
+        .hero {
+            padding-top: calc(var(--header-height) + 30px);
+            background: 
+                linear-gradient(rgba(61, 44, 46, 0.85), rgba(61, 44, 46, 0.9)), 
+                url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--branco);
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(185, 147, 108, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(185, 147, 108, 0.1) 0%, transparent 50%);
+        }
+        
+        .hero-content {
+            width: 100%;
+            position: relative;
+            z-index: 2;
+            padding: 20px;
+        }
+        
+        .hero h2 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 20px;
+            color: var(--branco);
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: slideInDown 1s ease-out;
+        }
+        
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero p {
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: var(--bege);
+            animation: slideInUp 1s ease-out 0.3s both;
+            padding: 0 10px;
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            animation: fadeIn 1s ease-out 0.6s both;
+        }
+        
+        /* Destaque Especial - Estofados */
+        .destaque-estofados {
+            background: var(--gradient-tecido);
+            padding: 40px 0;
+            color: white;
+            text-align: center;
+            margin-top: -1px;
+            position: relative;
+            z-index: 5;
+        }
+        
+        .destaque-estofados .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .destaque-item-especial {
+            text-align: center;
+            flex: 1;
+            min-width: 200px;
+            padding: 10px;
+        }
+        
+        .destaque-icon-especial {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            margin-bottom: 15px;
+            color: var(--marrom-escuro);
+        }
+        
+        .destaque-item-especial h4 {
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            margin-bottom: 10px;
+            color: var(--marrom-escuro);
+        }
+        
+        .destaque-item-especial p {
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+            color: var(--marrom-escuro);
+            opacity: 0.9;
+        }
+        
+        /* Sobre com foco em estofados */
+        .sobre {
+            background-color: var(--branco);
+            position: relative;
+        }
+        
+        .sobre:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(185, 147, 108, 0.05) 0%, transparent 30%),
+                radial-gradient(circle at 90% 80%, rgba(185, 147, 108, 0.05) 0%, transparent 30%);
+            pointer-events: none;
+        }
+        
+        .sobre-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .sobre-img {
+            flex: 1;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 
+                0 15px 30px var(--sombra),
+                0 0 0 1px rgba(185, 147, 108, 0.1);
+            transform: perspective(1000px) rotateY(-5deg);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+            max-width: 100%;
+        }
+        
+        .sobre-img:hover {
+            transform: perspective(1000px) rotateY(0deg);
+            box-shadow: 
+                0 25px 50px rgba(61, 44, 46, 0.2),
+                0 0 0 1px rgba(185, 147, 108, 0.2);
+        }
+        
+        .sobre-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .sobre-img:hover img {
+            transform: scale(1.05);
+        }
+        
+        .sobre-text {
+            flex: 1;
+        }
+        
+        .sobre-text h3 {
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            margin-bottom: 25px;
+            background: var(--gradient-tecido);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+        
+        .sobre-text p {
+            margin-bottom: 20px;
+            color: var(--preto);
+            font-size: clamp(0.95rem, 1.5vw, 1rem);
+        }
+        
+        .valores {
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(185, 147, 108, 0.05);
+            border-radius: 8px;
+            border-left: 4px solid var(--marrom-tecido);
+        }
+        
+        .valores h4 {
+            margin-bottom: 15px;
+            color: var(--marrom-escuro);
+        }
+        
+        .valores ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .valores li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .valores li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--marrom-tecido);
+            font-weight: bold;
+        }
+        
+        .instagram-link-sobre {
+            margin-top: 25px;
+            padding: 15px 25px;
+            background: rgba(185, 147, 108, 0.1);
+            border-radius: 8px;
+            border-left: 4px solid var(--marrom-tecido);
+        }
+        
+        .instagram-link-sobre p {
+            margin-bottom: 10px;
+            color: var(--marrom-escuro);
+            font-weight: 500;
+        }
+        
+        /* Processo de Trabalho */
+        .processo {
+            background-color: var(--bege-claro);
+            position: relative;
+        }
+        
+        .processo:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 90% 10%, rgba(185, 147, 108, 0.05) 0%, transparent 30%),
+                radial-gradient(circle at 10% 90%, rgba(185, 147, 108, 0.05) 0%, transparent 30%);
+            pointer-events: none;
+        }
+        
+        .processo-steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .step {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            padding: 30px 20px;
+            background: var(--branco);
+            border-radius: 12px;
+            box-shadow: 0 10px 20px var(--sombra);
+            transition: all 0.4s ease;
+        }
+        
+        .step:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 30px rgba(61, 44, 46, 0.2);
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-tecido);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        .step h3 {
+            margin-bottom: 15px;
+            color: var(--marrom-escuro);
+        }
+        
+        .step p {
+            color: var(--preto);
+            font-size: 0.95rem;
+        }
+        
+        /* Especialidades em Estofados */
+        .especialidades {
+            background-color: var(--branco);
+            position: relative;
+        }
+        
+        .especialidades:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 90% 10%, rgba(185, 147, 108, 0.05) 0%, transparent 30%),
+                radial-gradient(circle at 10% 90%, rgba(185, 147, 108, 0.05) 0%, transparent 30%);
+            pointer-events: none;
+        }
+        
+        .especialidades-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .especialidade-card {
+            background-color: var(--branco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 
+                0 10px 20px var(--sombra),
+                0 0 0 1px rgba(185, 147, 108, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .especialidade-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-tecido);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .especialidade-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 
+                0 20px 40px rgba(61, 44, 46, 0.2),
+                0 0 0 1px rgba(185, 147, 108, 0.2);
+        }
+        
+        .especialidade-card:hover:before {
+            transform: scaleX(1);
+        }
+        
+        .especialidade-img {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+            flex-shrink: 0;
+        }
+        
+        .especialidade-img:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 70%, rgba(61, 44, 46, 0.2));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .especialidade-card:hover .especialidade-img:after {
+            opacity: 1;
+        }
+        
+        .especialidade-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        
+        .especialidade-card:hover .especialidade-img img {
+            transform: scale(1.15);
+        }
+        
+        .especialidade-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .especialidade-content h3 {
+            font-size: clamp(1.3rem, 2vw, 1.5rem);
+            margin-bottom: 15px;
+            color: var(--marrom-escuro);
+        }
+        
+        .especialidade-content p {
+            color: var(--preto);
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+        
+        .especialidade-tag {
+            display: inline-block;
+            background: var(--gradient-tecido);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 10px;
+            align-self: flex-start;
+        }
+        
+        .instagram-chamada-especialidades {
+            text-align: center;
+            margin-top: 40px;
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: var(--preto);
+            padding: 0 10px;
+        }
+        
+        .instagram-chamada-especialidades a {
+            color: var(--marrom-tecido);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid transparent;
+            word-break: break-all;
+        }
+        
+        .instagram-chamada-especialidades a:hover {
+            color: var(--marrom-escuro);
+            border-bottom-color: var(--marrom-tecido);
+        }
+        
+        /* Materiais - Foco em tecidos */
+        .materiais {
+            background-color: var(--branco);
+            position: relative;
+        }
+        
+        .materiais:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(185, 147, 108, 0.05) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        
+        .materiais-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .material-item {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 10px;
+            background: rgba(185, 147, 108, 0.05);
+            transition: all 0.4s ease;
+            border: 1px solid transparent;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .material-item:hover {
+            transform: translateY(-10px);
+            background: rgba(185, 147, 108, 0.1);
+            border-color: rgba(185, 147, 108, 0.2);
+            box-shadow: 0 10px 20px rgba(61, 44, 46, 0.1);
+        }
+        
+        .material-icon {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            color: var(--marrom-tecido);
+            margin-bottom: 15px;
+            transition: transform 0.4s ease;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .material-item:hover .material-icon {
+            transform: scale(1.2);
+        }
+        
+        .material-item h4 {
+            font-size: clamp(1.1rem, 2vw, 1.2rem);
+            margin-bottom: 10px;
+            color: var(--marrom-escuro);
+        }
+        
+        .material-item p {
+            font-size: 0.95rem;
+        }
+        
+        /* Depoimentos */
+        .depoimentos {
+            background-color: var(--bege-claro);
+            position: relative;
+        }
+        
+        .depoimentos:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(185, 147, 108, 0.05) 0%, transparent 30%),
+                radial-gradient(circle at 90% 80%, rgba(185, 147, 108, 0.05) 0%, transparent 30%);
+            pointer-events: none;
+        }
+        
+        .depoimentos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .depoimento-card {
+            background-color: var(--branco);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 20px var(--sombra);
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .depoimento-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 30px rgba(61, 44, 46, 0.2);
+        }
+        
+        .depoimento-texto {
+            margin-bottom: 20px;
+            flex-grow: 1;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .depoimento-texto:before {
+            content: '"';
+            position: absolute;
+            left: 0;
+            top: -10px;
+            font-size: 3rem;
+            color: var(--marrom-tecido);
+            opacity: 0.3;
+            font-family: serif;
+        }
+        
+        .depoimento-autor {
+            border-top: 1px solid var(--bege);
+            padding-top: 15px;
+        }
+        
+        .depoimento-autor strong {
+            color: var(--marrom-escuro);
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .depoimento-autor span {
+            color: var(--marrom-claro);
+            font-size: 0.9rem;
+        }
+        
+        /* Contato */
+        .contato {
+            background-color: var(--branco);
+            position: relative;
+        }
+        
+        .contato:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(185, 147, 108, 0.05) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        
+        .contato-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contato-content p {
+            font-size: clamp(1rem, 2vw, 1.1rem);
+            margin-bottom: 50px;
+            color: var(--preto);
+            padding: 0 10px;
+        }
+        
+        .contato-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .info-contato-destaque {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--bege-claro);
+            padding: 20px;
+            border-radius: 10px;
+            min-width: 250px;
+            text-align: left;
+        }
+        
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--marrom-tecido);
+        }
+        
+        .info-item h4 {
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+        
+        .info-item p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+        
+        .info-item a {
+            color: var(--preto);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .info-item a:hover {
+            color: var(--marrom-tecido);
+        }
+        
+        .info-local {
+            background: var(--bege-claro);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 40px;
+            text-align: left;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .info-local h4 {
+            margin-bottom: 15px;
+            color: var(--marrom-escuro);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .info-local p {
+            margin-bottom: 10px;
+            color: var(--preto);
+        }
+        
+        .instagram-chamada-contato {
+            margin-top: 30px;
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: var(--preto);
+            padding: 0 10px;
+        }
+        
+        .instagram-chamada-contato a {
+            color: var(--marrom-tecido);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid transparent;
+            word-break: break-all;
+        }
+        
+        .instagram-chamada-contato a:hover {
+            color: var(--marrom-escuro);
+            border-bottom-color: var(--marrom-tecido);
+        }
+        
+        /* Footer - Foco em Estofados */
+        footer {
+            background: var(--gradient-marrom);
+            color: var(--bege);
+            padding: 60px 0 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(185, 147, 108, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(185, 147, 108, 0.1) 0%, transparent 40%);
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .footer-column h3 {
+            color: var(--branco);
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 2px;
+            background: var(--gradient-tecido);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-column p, .footer-column a {
+            color: var(--bege);
+            margin-bottom: 15px;
+            display: block;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-column a:hover {
+            color: var(--marrom-tecido);
+            transform: translateX(5px);
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+        }
+        
+        .social-icons a:hover {
+            background: var(--marrom-tecido);
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: var(--bege);
+            opacity: 0.8;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .area-atuacao {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+        }
+        
+        .area-atuacao h4 {
+            color: var(--branco);
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+        
+        .area-atuacao p {
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+        }
+        
+        /* ============================================
+           RESPONSIVIDADE - FOCO EM ESTOFADOS
+           ============================================ */
+        
+        @media (max-width: 1200px) {
+            .container {
+                padding: 0 30px;
+            }
+            
+            .hero h2 {
+                font-size: 3rem;
+            }
+            
+            .logo-img {
+                width: 160px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            section {
+                padding: var(--mobile-section-padding);
+            }
+            
+            .sobre-content {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .sobre-img, .sobre-text {
+                width: 100%;
+            }
+            
+            .sobre-img {
+                max-width: 600px;
+                margin: 0 auto;
+            }
+            
+            .processo-steps {
+                flex-direction: column;
+            }
+            
+            .step {
+                min-width: 100%;
+            }
+            
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            
+            .nav-menu ul {
+                gap: 20px;
+            }
+            
+            .hero-buttons, .contato-buttons {
+                gap: 20px;
+            }
+            
+            .btn-whatsapp, .btn-instagram, .btn-portfolio {
+                padding: 14px 30px;
+                min-width: 250px;
+            }
+            
+            .destaque-estofados .container {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .destaque-item-especial {
+                min-width: 100%;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .logo-img {
+                width: 140px;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.4rem;
+            }
+            
+            .logo-text p {
+                font-size: 0.85rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            /* Menu Mobile Otimizado */
+            .mobile-menu-btn {
+                display: flex;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: var(--header-height);
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - var(--header-height));
+                background: var(--gradient-marrom);
+                padding: 30px 20px;
+                transition: left 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+                overflow-y: auto;
+                z-index: 999;
+                backdrop-filter: blur(15px);
+                -webkit-backdrop-filter: blur(15px);
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .nav-menu ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 0;
+                width: 100%;
+            }
+            
+            .nav-menu li {
+                width: 100%;
+                text-align: center;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                opacity: 0;
+                transform: translateX(-20px);
+                transition: all 0.4s ease;
+            }
+            
+            .nav-menu.active li {
+                opacity: 1;
+                transform: translateX(0);
+            }
+            
+            .nav-menu.active li:nth-child(1) { transition-delay: 0.1s; }
+            .nav-menu.active li:nth-child(2) { transition-delay: 0.2s; }
+            .nav-menu.active li:nth-child(3) { transition-delay: 0.3s; }
+            .nav-menu.active li:nth-child(4) { transition-delay: 0.4s; }
+            .nav-menu.active li:nth-child(5) { transition-delay: 0.5s; }
+            .nav-menu.active li:nth-child(6) { transition-delay: 0.6s; }
+            
+            .nav-menu li:last-child {
+                border-bottom: none;
+            }
+            
+            .nav-menu a {
+                display: block;
+                padding: 20px;
+                font-size: 1.2rem;
+                width: 100%;
+                transition: all 0.3s ease;
+                min-height: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .nav-menu a:after {
+                display: none;
+            }
+            
+            .nav-menu a:hover {
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 10px;
+                transform: translateX(10px);
+            }
+            
+            /* Ajustes no Hero Section */
+            .hero {
+                padding-top: var(--header-height);
+                min-height: calc(100vh - var(--header-height));
+                padding-bottom: 60px;
+                background-attachment: scroll;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+                margin-bottom: 20px;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+                padding: 0 10px;
+            }
+            
+            .hero-buttons {
+                margin-top: 40px;
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+            
+            .btn-whatsapp, .btn-instagram, .btn-portfolio {
+                width: 100%;
+                max-width: 320px;
+                padding: 16px 20px;
+                font-size: 1rem;
+            }
+            
+            /* Ajustes Gerais de Espaçamento */
+            .section-title {
+                margin-bottom: 40px;
+                font-size: 2rem;
+            }
+            
+            .section-title:after {
+                width: 60px;
+                bottom: -12px;
+            }
+            
+            /* Ajustes na Seção Destaque */
+            .destaque-estofados {
+                padding: 30px 0;
+            }
+            
+            /* Ajustes na Seção Sobre */
+            .sobre-text h3 {
+                font-size: 1.8rem;
+                margin-bottom: 20px;
+            }
+            
+            /* Ajustes na Seção Especialidades */
+            .especialidades-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .especialidade-card {
+                max-width: 100%;
+            }
+            
+            .especialidade-card:hover {
+                transform: translateY(-10px) scale(1.01);
+            }
+            
+            /* Ajustes na Seção Depoimentos */
+            .depoimentos-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            /* Ajustes na Seção Materiais */
+            .materiais-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            
+            /* Ajustes na Seção Contato */
+            .contato-content p {
+                font-size: 1rem;
+                margin-bottom: 40px;
+                padding: 0 10px;
+            }
+            
+            .contato-buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+            
+            .info-contato-destaque {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .info-item {
+                width: 100%;
+                max-width: 350px;
+            }
+            
+            /* Ajustes no Footer */
+            footer {
+                padding: 50px 0 25px;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .footer-column {
+                min-width: 100%;
+            }
+            
+            .footer-column h3 {
+                font-size: 1.2rem;
+                margin-bottom: 20px;
+            }
+            
+            .footer-column h3:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .social-icons {
+                justify-content: center;
+            }
+            
+            .footer-bottom {
+                padding-top: 25px;
+                font-size: 0.85rem;
+            }
+            
+            /* Ajustes da Logo para Mobile */
+            .logo-img {
+                width: 120px;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.3rem;
+            }
+            
+            .logo-text p {
+                font-size: 0.8rem;
+            }
+            
+            .header-container {
+                padding: 10px 15px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .container {
+                padding: 0 20px;
+            }
+            
+            .header-container {
+                padding: 10px 15px;
+            }
+            
+            .logo {
+                gap: 10px;
+            }
+            
+            .logo-img {
+                width: 100px;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.2rem;
+            }
+            
+            .logo-text p {
+                font-size: 0.75rem;
+            }
+            
+            .hero {
+                padding-bottom: 50px;
+            }
+            
+            .hero h2 {
+                font-size: 1.9rem;
+                padding: 0 10px;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+                margin-bottom: 35px;
+            }
+            
+            .sobre-text h3 {
+                font-size: 1.6rem;
+            }
+            
+            .sobre-text p {
+                font-size: 1rem;
+            }
+            
+            .sobre-img {
+                transform: perspective(1000px) rotateY(0deg);
+            }
+            
+            .destaque-icon-especial, .material-icon {
+                font-size: 2rem;
+            }
+            
+            .destaque-item-especial h4, .material-item h4 {
+                font-size: 1.1rem;
+            }
+            
+            .btn-whatsapp, .btn-instagram, .btn-portfolio {
+                padding: 15px 20px;
+                font-size: 0.95rem;
+                min-width: unset;
+                width: 100%;
+            }
+            
+            .especialidade-content {
+                padding: 20px;
+            }
+            
+            .especialidade-content h3 {
+                font-size: 1.3rem;
+            }
+            
+            .materiais-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-column h3:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .footer-column h3 {
+                text-align: center;
+            }
+            
+            .social-icons {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 400px) {
+            .hero h2 {
+                font-size: 1.7rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .btn-whatsapp, .btn-instagram, .btn-portfolio {
+                font-size: 0.9rem;
+                padding: 14px 16px;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.1rem;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+            
+            .logo-img {
+                width: 90px;
+            }
+            
+            .logo {
+                gap: 8px;
+            }
+        }
+        
+        @media (hover: none) and (pointer: coarse) {
+            /* Remove efeitos hover em dispositivos touch */
+            .nav-menu a:hover {
+                background-color: transparent;
+                transform: none;
+            }
+            
+            .especialidade-card:hover {
+                transform: none;
+            }
+            
+            .especialidade-card:before {
+                transform: scaleX(1);
+            }
+            
+            .material-item:hover {
+                transform: none;
+            }
+            
+            .step:hover {
+                transform: none;
+            }
+            
+            .depoimento-card:hover {
+                transform: none;
+            }
+            
+            .btn-whatsapp:hover, .btn-instagram:hover, .btn-portfolio:hover {
+                transform: none;
+            }
+            
+            /* Aumentar áreas de toque para botões */
+            .nav-menu a {
+                padding: 20px;
+                min-height: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .btn {
+                min-height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            /* Ajustes de tamanho de fonte para melhor legibilidade em dispositivos móveis */
+            body {
+                font-size: 16px;
+            }
+        }
+        
+        /* Ajustes para telas muito altas */
+        @media (min-height: 900px) and (max-width: 768px) {
+            .hero {
+                min-height: 70vh;
+            }
+        }
+        
+        /* Prevenir problemas de largura em dispositivos pequenos */
+        @media (max-width: 350px) {
+            .logo-text h1 {
+                font-size: 1rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 1.4rem;
+            }
+            
+            .logo-img {
+                width: 80px;
+            }
+        }
+        
+        /* Animações gerais */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        /* Prevenir quebra de layout em telas muito pequenas */
+        html, body {
+            min-width: 320px;
+        }
+        
+        /* Melhorar a acessibilidade para navegação por teclado */
+        .btn:focus,
+        .nav-menu a:focus,
+        .mobile-menu-btn:focus {
+            outline: 2px solid var(--marrom-tecido);
+            outline-offset: 3px;
+        }
+        
+        /* Estilo para garantir que a logo fique sempre visível e nítida */
+        .logo-img img {
+            -webkit-backface-visibility: hidden;
+            -moz-backface-visibility: hidden;
+            backface-visibility: hidden;
+            transform: translateZ(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <div class="logo-img">
+                    <img src="logo.jpg" alt="Logo Medeiros Estofados">
+                </div>
+                <div class="logo-text">
+                    <h1>Medeiros Estofados</h1>
+                    <p>Especialistas em Estofados Personalizados</p>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu" aria-label="Menu principal">
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#processo">Processo</a></li>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#materiais">Materiais</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="fade-in">Estofados Personalizados que Transformam Seu Lar</h2>
+                <p class="fade-in">Há mais de 20 anos em Francisco Morato, criamos estofados exclusivos sob medida que unem conforto excepcional, design personalizado e tecidos premium para transformar seu ambiente.</p>
+                
+                <div class="hero-buttons fade-in">
+                    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um orçamento GRATUITO para estofados personalizados." class="btn btn-whatsapp" target="_blank" rel="noopener">
+                        <i class="fab fa-whatsapp"></i> Fazer Orçamento Gratuito
+                    </a>
+                    <a href="https://www.instagram.com/medeiros.estofados/" class="btn btn-instagram" target="_blank" rel="noopener">
+                        <i class="fab fa-instagram"></i> Ver Trabalhos Realizados
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destaque Especial - Estofados -->
+    <div class="destaque-estofados">
+        <div class="container">
+            <div class="destaque-item-especial">
+                <div class="destaque-icon-especial">
+                    <i class="fas fa-ruler-combined"></i>
+                </div>
+                <h4>Sob Medida</h4>
+                <p>Estofados personalizados para seu espaço</p>
+            </div>
+            
+            <div class="destaque-item-especial">
+                <div class="destaque-icon-especial">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h4>Tecidos Premium</h4>
+                <p>Ampla seleção de tecidos de alta qualidade</p>
+            </div>
+            
+            <div class="destaque-item-especial">
+                <div class="destaque-icon-especial">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h4>Reforma & Restauração</h4>
+                <p>Renovamos seus estofados antigos</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre Nós</h2>
+            <div class="sobre-content">
+                <div class="sobre-img">
+                    <img src="580467721_18088682555309656_8340726356877332558_n.jpg" alt="Oficina da Medeiros Estofados" loading="lazy">
+                </div>
+                <div class="sobre-text">
+                    <h3>Especialistas em Estofados desde 2001</h3>
+                    <p>A <strong>Medeiros Estofados</strong> é uma empresa familiar especializada em estofados personalizados, com mais de 20 anos de experiência no mercado. Localizada em Francisco Morato, nossa missão é criar estofados que unem conforto, durabilidade e design exclusivo.</p>
+                    <p>Utilizamos apenas materiais de primeira linha, com tecidos selecionados e espumas de alta densidade, garantindo produtos que encantam pela qualidade e resistência.</p>
+                    <p>Do sofá da sala à poltrona do home office, criamos peças únicas que se adaptam perfeitamente ao seu estilo de vida e espaço.</p>
+                    
+                    <div class="valores">
+                        <h4>Nossos Valores</h4>
+                        <ul>
+                            <li><strong>Qualidade Garantida:</strong> Utilizamos apenas materiais premium e mão de obra especializada</li>
+                            <li><strong>Atendimento Personalizado:</strong> Cada projeto é único e feito sob medida para você</li>
+                            <li><strong>Compromisso com Prazos:</strong> Entregamos no prazo combinado, sem surpresas</li>
+                            <li><strong>Transparência Total:</strong> Orçamento detalhado sem custos ocultos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="instagram-link-sobre">
+                        <p>Confira nosso trabalho em nosso perfil do Instagram: <a href="https://www.instagram.com/medeiros.estofados/" target="_blank" rel="noopener">@medeiros.estofados</a></p>
+                        <p>Lá você encontrará fotos e vídeos dos nossos projetos realizados!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processo de Trabalho -->
+    <section class="processo" id="processo">
+        <div class="container">
+            <h2 class="section-title">Como Trabalhamos</h2>
+            <div class="processo-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Orçamento e Consulta</h3>
+                    <p>Visita técnica gratuita para avaliar suas necessidades e espaço</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Escolha de Materiais</h3>
+                    <p>Seleção de tecidos, cores e especificações técnicas</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Fabricação</h3>
+                    <p>Produção artesanal com atenção aos detalhes</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Entrega e Instalação</h3>
+                    <p>Entrega com montagem e ajustes no local</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Especialidades -->
+    <section class="especialidades" id="especialidades">
+        <div class="container">
+            <h2 class="section-title">Nossas Especialidades</h2>
+            <div class="especialidades-grid">
+                <div class="especialidade-card">
+                    <div class="especialidade-img">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Sofás Personalizados" loading="lazy">
+                    </div>
+                    <div class="especialidade-content">
+                        <h3>Sofás Personalizados</h3>
+                        <p>Sofás em L, retrátil, cama ou convencional, todos feitos sob medida para seu espaço e estilo de vida. Conforto que se adapta a você.</p>
+                        <span class="especialidade-tag">Mais Procurado</span>
+                    </div>
+                </div>
+                
+                <div class="especialidade-card">
+                    <div class="especialidade-img">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1558&q=80" alt="Poltronas e Cadeiras" loading="lazy">
+                    </div>
+                    <div class="especialidade-content">
+                        <h3>Poltronas e Cadeiras</h3>
+                        <p>Poltronas de descanso, cadeiras de escritório e peças únicas para complementar sua decoração com estilo e conforto.</p>
+                        <span class="especialidade-tag">Conforto Garantido</span>
+                    </div>
+                </div>
+                
+                <div class="especialidade-card">
+                    <div class="especialidade-img">
+                        <img src="https://images.unsplash.com/photo-1599696848652-f0ff23bc911f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1467&q=80" alt="Reforma de Estofados" loading="lazy">
+                    </div>
+                    <div class="especialidade-content">
+                        <h3>Reforma de Estofados</h3>
+                        <p>Renovamos seus estofados antigos, trocando tecidos, espumas e estrutura para devolver vida às peças com qualidade superior.</p>
+                        <span class="especialidade-tag">Econômico e Sustentável</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="instagram-chamada-especialidades">
+                <p>Veja exemplos reais do nosso trabalho em nosso perfil do Instagram: <a href="https://www.instagram.com/medeiros.estofados/" target="_blank" rel="noopener">@medeiros.estofados</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materiais -->
+    <section class="materiais" id="materiais">
+        <div class="container">
+            <h2 class="section-title">Nossos Materiais</h2>
+            <div class="materiais-grid">
+                <div class="material-item">
+                    <div class="material-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h4>Tecidos Nobres</h4>
+                    <p>Veludo, linho, couro ecológico e tecidos antimanchas</p>
+                </div>
+                
+                <div class="material-item">
+                    <div class="material-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h4>Espumas Premium</h4>
+                    <p>Espumas de alta densidade para maior durabilidade</p>
+                </div>
+                
+                <div class="material-item">
+                    <div class="material-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h4>Madeira de Reflorestamento</h4>
+                    <p>Estruturas resistentes e sustentáveis</p>
+                </div>
+                
+                <div class="material-item">
+                    <div class="material-icon">
+                        <i class="fas fa-feather-alt"></i>
+                    </div>
+                    <h4>Enchimentos Especiais</h4>
+                    <p>Plumas, fibras siliconadas e materiais hipoalergênicos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos" id="depoimentos">
+        <div class="container">
+            <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="depoimento-texto">
+                        <p>"Reformei meu sofá com a Medeiros e ficou como novo! Atendimento excelente, prazos cumpridos e acabamento impecável. Recomendo!"</p>
+                    </div>
+                    <div class="depoimento-autor">
+                        <strong>Maria Silva</strong>
+                        <span>Francisco Morato</span>
+                    </div>
+                </div>
+                
+                <div class="depoimento-card">
+                    <div class="depoimento-texto">
+                        <p>"Encomendei um sofá sob medida para minha sala e superou todas as expectativas. O acabamento é perfeito e o conforto é excepcional."</p>
+                    </div>
+                    <div class="depoimento-autor">
+                        <strong>João Santos</strong>
+                        <span>Campo Limpo Paulista</span>
+                    </div>
+                </div>
+                
+                <div class="depoimento-card">
+                    <div class="depoimento-texto">
+                        <p>"Profissionais extremamente competentes e atenciosos. Reformaram 3 poltronas que estavam em mau estado e ficaram perfeitas!"</p>
+                    </div>
+                    <div class="depoimento-autor">
+                        <strong>Ana Oliveira</strong>
+                        <span>Franco da Rocha</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contato-content">
+                <p>Está precisando de um estofado novo ou quer reformar seu sofá favorito? <strong>Entre em contato conosco para um orçamento personalizado sem compromisso.</strong> Respondemos rapidamente pelo WhatsApp ou você pode conferir mais trabalhos no nosso Instagram.</p>
+                
+                <div class="info-contato-destaque">
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Telefone/WhatsApp</h4>
+                            <p><a href="tel:+5511999999999">(11) 99999-9999</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <p>Segunda a Sexta: 8h às 18h</p>
+                            <p>Sábado: 8h às 12h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contato-buttons">
+                    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um orçamento GRATUITO para estofados personalizados." class="btn btn-whatsapp" target="_blank" rel="noopener">
+                        <i class="fab fa-whatsapp"></i> Solicitar Orçamento pelo WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/medeiros.estofados/" class="btn btn-instagram" target="_blank" rel="noopener">
+                        <i class="fab fa-instagram"></i> Ver Trabalhos no Instagram
+                    </a>
+                </div>
+                
+                <div class="info-local">
+                    <h4><i class="fas fa-map-marker-alt"></i> Nosso Endereço</h4>
+                    <p><strong>Medeiros Estofados</strong></p>
+                    <p>R. Prof. Messias L.C. de Matos, 399 - Vassoura 1 - Recanto Feliz</p>
+                    <p>Francisco Morato - SP, 07950-100</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Medeiros Estofados</h3>
+                    <p>Especialistas em estofados personalizados há mais de 20 anos. Transformamos ambientes com peças únicas, conforto excepcional e acabamento impecável.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/medeiros.estofados/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="tel:+5511999999999" aria-label="Telefone"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> R. Prof. Messias L.C. de Matos, 399</p>
+                    <p>Vassoura 1 - Recanto Feliz</p>
+                    <p>Francisco Morato - SP, 07950-100</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+                    <p><i class="fas fa-envelope"></i> contato@medeirosestofados.com</p>
+                    <p><i class="fas fa-clock"></i> Segunda a Sexta: 8h às 18h</p>
+                    <p><i class="fas fa-clock"></i> Sábado: 8h às 12h</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <a href="#home">Início</a>
+                    <a href="#sobre">Sobre Nós</a>
+                    <a href="#processo">Processo</a>
+                    <a href="#especialidades">Especialidades</a>
+                    <a href="#materiais">Materiais</a>
+                    <a href="#contato">Contato</a>
+                    
+                    <div class="area-atuacao">
+                        <h4>Área de Atuação</h4>
+                        <p>Francisco Morato e região:</p>
+                        <p>Campo Limpo Paulista</p>
+                        <p>Franco da Rocha</p>
+                        <p>Caieiras</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2023</span> Medeiros Estofados - Especialistas em Estofados Personalizados</p>
+                <p>Transformando seus sonhos em conforto desde 2001 | Francisco Morato - SP</p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">Garantia de 2 anos contra defeitos de fabricação | CNPJ: XX.XXX.XXX/0001-XX</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile com efeitos CSS3
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        function toggleMobileMenu() {
+            const isActive = navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = isActive 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+            
+            // Prevenir scroll do body quando menu está aberto
+            document.body.style.overflow = isActive ? 'hidden' : '';
+            
+            // Adicionar aria-expanded para acessibilidade
+            mobileMenuBtn.setAttribute('aria-expanded', isActive);
+            
+            // Efeito de rotação no botão
+            mobileMenuBtn.style.transform = isActive ? 'rotate(90deg)' : 'rotate(0deg)';
+        }
+        
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        
+        // Fechar menu ao clicar em um link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (navMenu.classList.contains('active')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+        
+        // Fechar menu ao tocar fora (apenas para mobile)
+        document.addEventListener('click', (e) => {
+            const isMobile = window.innerWidth <= 768;
+            if (isMobile && navMenu.classList.contains('active') && 
+                !navMenu.contains(e.target) && 
+                !mobileMenuBtn.contains(e.target)) {
+                toggleMobileMenu();
+            }
+        });
+        
+        // Fechar menu ao pressionar ESC
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                toggleMobileMenu();
+            }
+        });
+        
+        // Animação de entrada para elementos com Intersection Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        // Observar elementos para animação
+        document.querySelectorAll('.sobre-content, .step, .especialidade-card, .material-item, .depoimento-card').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Atualizar ano no footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Executar ao carregar a página
+        window.addEventListener('load', () => {
+            adjustHeroHeight();
+            adjust3DEffects();
+        });
+        
+        // Redimensionamento
+        window.addEventListener('resize', () => {
+            adjustHeroHeight();
+            adjust3DEffects();
+            
+            // Fechar menu mobile ao redimensionar para desktop
+            if (window.innerWidth > 768 && navMenu.classList.contains('active')) {
+                toggleMobileMenu();
+            }
+        });
+        
+        // Ajustar altura do hero para telas móveis
+        function adjustHeroHeight() {
+            const hero = document.querySelector('.hero');
+            const headerHeight = document.querySelector('header').offsetHeight;
+            
+            if (window.innerWidth <= 768) {
+                hero.style.minHeight = `calc(100vh - ${headerHeight}px)`;
+            } else {
+                hero.style.minHeight = '100vh';
+            }
+        }
+        
+        // Reduzir efeitos 3D em dispositivos móveis para melhor performance
+        function adjust3DEffects() {
+            const sobreImg = document.querySelector('.sobre-img');
+            if (window.innerWidth <= 576) {
+                sobreImg.style.transform = 'perspective(1000px) rotateY(0deg)';
+            } else {
+                sobreImg.style.transform = 'perspective(1000px) rotateY(-5deg)';
+            }
+        }
+        
+        // Suavizar scroll para âncoras
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const headerHeight = document.querySelector('header').offsetHeight;
+                    window.scrollTo({
+                        top: targetElement.offsetTop - headerHeight,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Prevenir envio de formulários (caso existam)
+        const forms = document.querySelectorAll('form');
+        forms.forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+            });
+        });
+        
+        // Adicionar classe para dispositivos touch
+        if ('ontouchstart' in window || navigator.maxTouchPoints) {
+            document.body.classList.add('touch-device');
+        } else {
+            document.body.classList.add('no-touch-device');
+        }
+        
+        // Contador de chamadas (opcional)
+        let callCount = 0;
+        const whatsappButtons = document.querySelectorAll('.btn-whatsapp');
+        whatsappButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                callCount++;
+                console.log(`Orçamento solicitado ${callCount} vezes`);
+            });
+        });
+    </script>
+</body>
+</html>
